@@ -1,0 +1,6 @@
+{
+  "name": "Business Developers",
+  "description": "متجر إلكتروني حديث وفاخر لبيع الخدمات الرقمية والتقنية وإدارة المشاريع",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

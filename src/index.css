@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Elegant Light Tech Palette - Rich Slate background & Deep Navy-Slate typography */
+  --color-slate-950: #f8fafc; /* Page Background: extremely soft off-white/light-grey */
+  --color-slate-900: #ffffff; /* Card Background: pure crisp white */
+  --color-slate-850: #f1f5f9; /* Row/Muted container background */
+  --color-slate-800: #e2e8f0; /* Default subtle borders, clean & faint */
+  --color-slate-700: #cbd5e1; /* Active/hover borders */
+  --color-slate-600: #64748b; /* Cool blue-grey for secondary notes */
+  --color-slate-500: #475569; /* Secondary text and labels */
+  --color-slate-400: #334155; /* Muted descriptions */
+  --color-slate-350: #64748b; /* Readable labels */
+  --color-slate-300: #1e293b; /* Paragraph text default */
+  --color-slate-200: #0f172a; /* Headings and prominent titles - deep navy-slate */
+  --color-slate-100: #1e293b; /* Readable paragraph bodies */
+
+  /* Technical Violet/Indigo & Blue Accent - Sovereign Modern SaaS feel */
+  --color-amber-500: #4f46e5; /* Main Brand Accent: Tech Indigo */
+  --color-amber-400: #6366f1; /* Bright Indigo-Violet accent */
+  --color-amber-300: #818cf8; /* Soft champagne blue-violet */
+  --color-amber-200: #e0e7ff; /* Luxurious soft indigo backgrounds */
+  --color-amber-100: #f5f7ff; /* High contrast technical badge overlay */
+  --color-yellow-600: #4f46e5; /* Primary CTA right gradient edge */
+  --color-yellow-700: #4338ca; /* Darker navy-indigo boundary */
+  
+  /* Animations Config */
+  --animate-fadeIn: fadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Custom premium ambient lighting and elegant details */
+@layer base {
+  html, body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: "Cairo", "Space Grotesk", sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(99, 102, 241, 0.15);
+    color: #4f46e5;
+  }
+
+  /* Exquisite Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 60px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f8fafc;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+    border: 1px solid rgba(99, 102, 241, 0.05);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4f46e5;
+  }
+}
+
+/* Custom utility classes */
+@utility bg-luxury-gradient {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+}
+
+@utility text-gold-glow {
+  text-shadow: 0 0 15px rgba(99, 102, 241, 0.12);
+}
+
+@utility border-gold-subtle {
+  border-color: rgba(99, 102, 241, 0.1);
+}
